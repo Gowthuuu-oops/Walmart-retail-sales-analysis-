@@ -27,6 +27,3 @@ This project involves analysing Walmart retail data using Python to understand s
 - Data Visualisation
 - Python Libraries
 
-Aspiring Data Analyst
-
-[LinkedIn](https://linkedin.com/in/pooja-shree-n-17569234a) | [GitHub](https://github.com/Pooja-bot766)
